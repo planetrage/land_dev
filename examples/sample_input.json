@@ -1,0 +1,43 @@
+{
+  "domain": "example-construction.com",
+  "business_name": "Example Construction LLC",
+  "business_type": "civil_engineering",
+  "source": "pete_scraper",
+  "location": "Austin, TX",
+  "phone": "512-555-0100",
+  "pages": [
+    {
+      "url": "/",
+      "title": "Example Construction LLC - Civil Engineering Austin TX",
+      "meta_description": "Full-service civil engineering and land development contractor serving Austin, TX since 2008.",
+      "h1": "Austin's Trusted Civil Engineering Partner",
+      "content": "Example Construction LLC has been delivering civil engineering solutions across Central Texas for over 15 years. Our services include site grading, utility installation, road construction, and land development. Licensed and bonded in Texas. Call us at 512-555-0100 for a free estimate."
+    },
+    {
+      "url": "/services",
+      "title": "Civil Engineering Services - Example Construction LLC",
+      "meta_description": "Site grading, utility installation, road construction and land development services in Austin TX.",
+      "h1": "Our Civil Engineering Services",
+      "content": "We offer comprehensive civil engineering services: Site Preparation & Grading, Underground Utility Installation, Road and Driveway Construction, Stormwater Management, Erosion Control, Land Clearing, and Commercial Site Development."
+    },
+    {
+      "url": "/about",
+      "title": "About Us - Example Construction LLC",
+      "meta_description": "Family-owned civil engineering firm founded in Austin TX in 2008.",
+      "h1": "About Example Construction",
+      "content": "Founded in 2008 by John Example, Example Construction has grown from a small grading operation to a full-service civil engineering firm with 45 employees. We are licensed, bonded, and insured in the state of Texas."
+    },
+    {
+      "url": "/contact",
+      "title": "Contact Us - Example Construction LLC",
+      "meta_description": "Contact Example Construction LLC for civil engineering projects in Austin TX.",
+      "h1": "Contact Us",
+      "content": "Get in touch: 512-555-0100 | info@example-construction.com | 1234 Industrial Blvd, Austin TX 78701. Office hours: Mon-Fri 7am-5pm."
+    }
+  ],
+  "meta": {
+    "google_rating": 4.7,
+    "review_count": 38,
+    "years_in_business": 15
+  }
+}
